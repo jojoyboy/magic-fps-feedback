@@ -1,0 +1,16 @@
+name: Feedback or feature request
+description: Suggest an improvement or share your experience.
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: "**This report is public.** Omit usernames, personal data, server addresses
+      and full logs. [Send private feedback instead](https://magic-fps.felinepancake16.chatgpt.site/#feedback)."
+- type: textarea
+  id: details0
+  attributes:
+    label: Your feedback
+    description: What worked well, what got in the way, and what would help?
+  validations:
+    required: true

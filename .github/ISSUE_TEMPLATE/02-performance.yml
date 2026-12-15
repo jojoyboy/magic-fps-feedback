@@ -1,0 +1,39 @@
+name: Performance report
+description: Share benchmark results, stutter or an unexpected tuning decision.
+labels:
+- performance
+body:
+- type: markdown
+  attributes:
+    value: "**This report is public.** Omit usernames, personal data, server addresses
+      and full logs. [Send private feedback instead](https://magic-fps.felinepancake16.chatgpt.site/#feedback)."
+- type: input
+  id: environment
+  attributes:
+    label: Versions and platform
+    placeholder: Minecraft 26.4, Magic FPS 1.6.0-dev.15, Fabric, Java 25, Windows
+      11
+  validations:
+    required: true
+- type: textarea
+  id: details0
+  attributes:
+    label: Test conditions
+    description: Include CPU, GPU, render distance, shader, target, VSync, power mode
+      and test scene.
+  validations:
+    required: true
+- type: textarea
+  id: details1
+  attributes:
+    label: Results
+    description: Include average FPS, 1% lows, before and after if available, and
+      what felt different.
+  validations:
+    required: true
+- type: textarea
+  id: excerpt
+  attributes:
+    label: Optional sanitized excerpt
+    description: Only the relevant Magic FPS lines. Remove personal information.
+    render: text
